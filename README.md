@@ -1,4 +1,4 @@
-# Hi, I'm Mide 👋
+# Hi, I'm Mide
 
 **GTM Engineer.** I build the systems behind B2B revenue: automated pipelines that find, enrich, score and route high-quality leads so sales teams spend their time closing, not searching.
 
